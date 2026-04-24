@@ -1,0 +1,14 @@
+event_id,title,category,date_start,date_end,venue,city,planning_region,lat,lng,price_type,price_value,source_name,source_url,description
+evt001,Riga Jazz Night,Concert,2026-05-02,2026-05-02,Palladium,Riga,Riga,56.9550,24.1260,Paid,24,Demo Seed,https://example.com/events/riga-jazz-night,Evening jazz concert with Baltic and Nordic performers.
+evt002,Jurmala Spring Market,Market,2026-05-03,2026-05-03,Dzintari Square,Jurmala,Riga,56.9727,23.7966,Free,,Demo Seed,https://example.com/events/jurmala-spring-market,Outdoor market with food stalls local crafts and live music.
+evt003,Sigulda Trail Weekend,Sports,2026-05-10,2026-05-11,Gauja National Park,Sigulda,Riga,57.1538,24.8595,Paid,18,Demo Seed,https://example.com/events/sigulda-trail-weekend,Trail running and hiking program for different skill levels.
+evt004,Cesis Castle Lights,Family,2026-05-16,2026-05-16,Cesis Castle Park,Cesis,Vidzeme,57.3123,25.2749,Free,,Demo Seed,https://example.com/events/cesis-castle-lights,Family evening with projection art workshops and food stands.
+evt005,Valmiera Design Talks,Conference,2026-05-21,2026-05-21,Valmiera Culture Centre,Valmiera,Vidzeme,57.5385,25.4264,Paid,12,Demo Seed,https://example.com/events/valmiera-design-talks,Short talks on design tourism and regional entrepreneurship.
+evt006,Madona Food Fair,Food,2026-05-24,2026-05-24,Madona Town Square,Madona,Vidzeme,56.8533,26.2169,Free,,Demo Seed,https://example.com/events/madona-food-fair,Regional producers and tasting stands from across Vidzeme.
+evt007,Liepaja Sunset Stage,Concert,2026-06-05,2026-06-05,Seaside Park Stage,Liepaja,Kurzeme,56.5047,21.0108,Paid,20,Demo Seed,https://example.com/events/liepaja-sunset-stage,Open air concert by the sea with indie and electronic acts.
+evt008,Ventspils Family Science Day,Family,2026-06-06,2026-06-06,Science Centre VIZIUM,Ventspils,Kurzeme,57.3894,21.5606,Free,,Demo Seed,https://example.com/events/ventspils-family-science-day,Hands-on science demos for children and parents.
+evt009,Kuldiga River Festival,Festival,2026-06-13,2026-06-13,Old Town,Kuldiga,Kurzeme,56.9690,21.9572,Paid,10,Demo Seed,https://example.com/events/kuldiga-river-festival,Community festival with music river activities and street food.
+evt010,Jelgava Theatre Weekend,Theater,2026-06-19,2026-06-20,Jelgava Culture House,Jelgava,Zemgale,56.6527,23.7128,Paid,16,Demo Seed,https://example.com/events/jelgava-theatre-weekend,Two-day theater program with guest performances and workshops.
+evt011,Daugavpils Art Route,Exhibition,2026-06-26,2026-06-26,Rothko Museum,Daugavpils,Latgale,55.8747,26.5362,Paid,14,Demo Seed,https://example.com/events/daugavpils-art-route,Contemporary exhibitions and curator talks across the city.
+evt012,Rezekne Choir Gathering,Concert,2026-06-27,2026-06-27,Gors,Rezekne,Latgale,56.5099,27.3331,Free,,Demo Seed,https://example.com/events/rezekne-choir-gathering,Regional choirs perform a free summer concert program.
+

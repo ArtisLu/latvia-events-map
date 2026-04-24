@@ -1,0 +1,5 @@
+source_id,source_name,source_type,listing_url,local_path,parser_slug,active,status_note
+demo_seed,Demo seed data,local_csv,,data/sample_events.csv,demo_seed,TRUE,Implemented now and useful for interface development.
+latvia_html_template,HTML source placeholder,html,https://replace-with-real-source.example/events,,generic_event_listing,FALSE,Reserved for a future curated Latvia event page parser.
+latvia_json_template,JSON feed placeholder,json_api,https://replace-with-real-source.example/api/events,,generic_json_feed,FALSE,Reserved for event APIs or structured feeds.
+latvia_rss_template,RSS feed placeholder,rss,https://replace-with-real-source.example/rss,,generic_rss_feed,FALSE,Reserved for publishers that expose RSS calendars.
